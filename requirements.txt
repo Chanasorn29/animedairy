@@ -1,0 +1,11 @@
+django
+django-allauth
+django-extensions
+requests
+PyJWT
+djangorestframework
+gunicorn
+psycopg2-binary
+dotenv
+cryptography
+Pillow
